@@ -1,0 +1,431 @@
+Run ID,Process,Workload,Elapsed seconds,CPU time since start (ms),CPU during interval (% of one core),Physical footprint (MiB),Resident memory (MiB),Spotify events since start
+TrackBar,TrackBar 1.3,Steady playback,1.004387,0.716651,0.071355,11.86719,24.48047,0
+TrackBar,TrackBar 1.3,Steady playback,2.005156,0.716651,0.0,11.86719,24.48047,0
+TrackBar,TrackBar 1.3,Steady playback,3.002927,0.716651,0.0,11.86719,24.48047,0
+TrackBar,TrackBar 1.3,Steady playback,4.002930,0.716651,0.0,11.86719,24.48047,0
+TrackBar,TrackBar 1.3,Steady playback,5.004824,0.716651,0.0,11.86719,24.48047,0
+TrackBar,TrackBar 1.3,Steady playback,6.004748,1.041411,0.032478,11.83984,24.45312,0
+TrackBar,TrackBar 1.3,Steady playback,7.002880,1.041411,0.0,11.83984,24.45312,0
+TrackBar,TrackBar 1.3,Steady playback,8.004926,1.041411,0.0,11.83984,24.45312,0
+TrackBar,TrackBar 1.3,Steady playback,9.004745,1.041411,0.0,11.83984,24.45312,0
+TrackBar,TrackBar 1.3,Steady playback,10.003128,1.041411,0.0,11.83984,24.45312,0
+TrackBar,TrackBar 1.3,Steady playback,11.002977,1.108065,0.006666,11.82422,24.43750,0
+TrackBar,TrackBar 1.3,Steady playback,12.004931,1.108065,0.0,11.82422,24.43750,0
+TrackBar,TrackBar 1.3,Steady playback,13.004747,1.108065,0.0,11.82422,24.43750,0
+TrackBar,TrackBar 1.3,Steady playback,14.004798,1.108065,0.0,11.82422,24.43750,0
+TrackBar,TrackBar 1.3,Steady playback,15.003661,1.108065,0.0,11.82422,24.43750,0
+TrackBar,TrackBar 1.3,Steady playback,16.003659,1.108065,0.0,11.82422,24.43750,0
+TrackBar,TrackBar 1.3,Steady playback,17.002961,1.108065,0.0,11.82422,24.43750,0
+TrackBar,TrackBar 1.3,Steady playback,18.004822,1.108065,0.0,11.82422,24.43750,0
+TrackBar,TrackBar 1.3,Steady playback,19.003006,2.550823,0.144538,11.84766,24.46094,0
+TrackBar,TrackBar 1.3,Steady playback,20.003503,3.406273,0.085503,11.85938,24.45703,0
+TrackBar,TrackBar 1.3,Steady playback,21.003595,3.406273,0.0,11.85938,24.45703,0
+TrackBar,TrackBar 1.3,Steady playback,22.003208,3.406273,0.0,11.85938,24.45703,0
+TrackBar,TrackBar 1.3,Steady playback,23.003731,3.406273,0.0,11.85938,24.45703,0
+TrackBar,TrackBar 1.3,Steady playback,24.003633,3.406273,0.0,11.85938,24.45703,0
+TrackBar,TrackBar 1.3,Steady playback,25.002685,3.450184,0.004395,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,26.001104,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,27.003761,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,28.002836,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,29.003774,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,30.003680,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,31.003333,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,32.002702,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,33.003125,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,34.003171,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,35.003735,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,36.003239,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,37.003767,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,38.003290,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,39.003096,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,40.003341,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,41.002944,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,42.003154,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,43.003425,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,44.002935,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,45.003910,3.450184,0.0,11.83984,24.44141,0
+TrackBar,TrackBar 1.3,Steady playback,46.003692,14.474007,1.102623,11.91016,24.57031,0
+TrackBar,TrackBar 1.3,Steady playback,47.003306,14.474007,0.0,11.91016,24.57031,0
+TrackBar,TrackBar 1.3,Steady playback,48.003507,14.474007,0.0,11.91016,24.57031,0
+TrackBar,TrackBar 1.3,Steady playback,49.002930,14.474007,0.0,11.91016,24.57031,0
+TrackBar,TrackBar 1.3,Steady playback,50.003701,14.474007,0.0,11.91016,24.57031,0
+TrackBar,TrackBar 1.3,Steady playback,51.003755,14.627570,0.015355,11.89453,24.55469,0
+TrackBar,TrackBar 1.3,Steady playback,52.002841,14.627570,0.0,11.89453,24.55469,0
+TrackBar,TrackBar 1.3,Steady playback,53.003608,14.627570,0.0,11.89453,24.55469,0
+TrackBar,TrackBar 1.3,Steady playback,54.003217,14.627570,0.0,11.89453,24.55469,0
+TrackBar,TrackBar 1.3,Steady playback,55.003002,14.627570,0.0,11.89453,24.55469,0
+TrackBar,TrackBar 1.3,Steady playback,56.003668,14.627570,0.0,11.89453,24.55469,0
+TrackBar,TrackBar 1.3,Steady playback,57.003672,14.627570,0.0,11.89453,24.55469,0
+TrackBar,TrackBar 1.3,Steady playback,58.002772,14.627570,0.0,11.89453,24.55469,0
+TrackBar,TrackBar 1.3,Steady playback,59.003021,14.627570,0.0,11.89453,24.55469,0
+TrackBar,TrackBar 1.3,Steady playback,60.003757,14.627570,0.0,11.89453,24.55469,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,1.000676,3.704383,0.370206,19.29688,45.90234,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,2.001093,6.602978,0.289739,19.29688,45.90234,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,3.003042,9.250431,0.26423,19.29688,45.90234,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,4.001177,11.679357,0.243346,19.29688,45.90234,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,5.001035,14.059223,0.23802,19.29688,45.90234,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,6.003175,16.545991,0.248146,19.29688,45.90234,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,7.002784,19.107778,0.256279,19.29688,45.90234,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,8.001927,21.958631,0.28533,19.29688,45.90234,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,9.003164,23.859147,0.189817,19.30078,45.90625,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,10.001861,25.870670,0.201415,19.27344,45.87891,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,11.001301,28.330462,0.246117,19.27344,45.87891,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,12.003042,30.828818,0.249401,19.27344,45.87891,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,13.002229,35.150778,0.432548,19.28516,45.89844,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,14.002245,37.420218,0.22694,19.28516,45.89844,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,15.003186,39.901566,0.247902,19.28516,45.89844,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,16.002008,41.581950,0.168237,19.28516,45.89844,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,17.001679,43.973402,0.239224,19.28516,45.89844,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,18.003054,45.796411,0.182051,19.27734,45.85938,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,19.001806,48.274970,0.248166,19.27734,45.85938,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,20.000336,50.389823,0.211797,19.27734,45.85938,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,21.003039,52.722339,0.232623,19.27734,45.85938,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,22.001043,55.153313,0.243584,19.27734,45.85938,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,23.001592,58.478256,0.332312,19.28516,45.86719,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,24.003023,60.831333,0.234971,19.28516,45.86719,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,25.004352,63.564508,0.272955,19.28516,45.86719,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,26.002278,65.916674,0.235705,19.28516,45.86719,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,27.003029,68.066260,0.214797,19.29688,45.87891,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,28.000874,70.277657,0.221617,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,29.001098,72.889942,0.26117,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,30.003082,75.279449,0.238478,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,31.002762,77.117642,0.183878,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,32.003175,79.658012,0.253932,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,33.003091,81.687380,0.202954,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,34.001910,84.091875,0.240734,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,35.001358,85.968800,0.187796,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,36.003117,88.013960,0.204157,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,37.002164,90.764995,0.275366,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,38.001289,93.064000,0.230102,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,39.003129,95.752052,0.268312,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,40.002711,98.123315,0.237225,19.28906,45.87109,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,41.002536,102.350151,0.422758,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,42.003441,104.837045,0.248465,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,43.002807,107.609092,0.277381,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,44.002836,109.726057,0.21169,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,45.003046,112.411196,0.268458,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,46.001953,114.812942,0.240437,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,47.002343,117.312274,0.249836,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,48.003142,120.057924,0.274346,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,49.003116,122.125870,0.2068,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,50.001959,124.092630,0.196904,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,51.003045,126.936646,0.284093,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,52.002801,128.755096,0.181889,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,53.003234,131.325302,0.256909,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,54.003168,133.692088,0.236694,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,55.002612,136.143355,0.245263,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,56.003102,138.590823,0.244627,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,57.003080,141.428729,0.283797,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,58.001809,143.806104,0.23804,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,59.002296,146.127113,0.231988,19.29297,45.87500,0
+PockDefault,Pock 0.9.0-22 + Spotify Playing 1.1,Default widget during playback,60.003123,148.295550,0.216665,19.29297,45.87500,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",1.003853,1.781885,0.177514,20.52734,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",2.004611,1.781885,0.0,20.52734,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",3.001612,1.781885,0.0,20.52734,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",4.000832,2.493189,0.071186,20.53906,48.17969,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",5.000100,2.493189,0.0,20.53906,48.17969,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",6.000167,2.571046,0.007785,20.53906,48.17969,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",7.000517,2.571046,0.0,20.53906,48.17969,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",8.002065,2.683945,0.011272,20.54297,48.18359,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",9.001237,2.949447,0.026572,20.54297,48.18359,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",9.999974,2.949447,0.0,20.54297,48.18359,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",11.000030,2.990168,0.004072,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",12.000125,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",13.000099,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",14.001304,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",14.999946,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",16.000532,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",17.001643,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",18.000513,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",19.001583,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",20.000106,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",20.999762,2.990168,0.0,20.52344,48.16406,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",22.003190,4.781612,0.178532,20.55859,48.19531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",23.001651,4.781612,0.0,20.55859,48.19531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",24.000039,4.781612,0.0,20.55859,48.19531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",25.003047,4.781612,0.0,20.55859,48.19531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",25.999952,4.781612,0.0,20.55859,48.19531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",26.999856,4.781612,0.0,20.55859,48.19531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",28.000534,4.822396,0.004076,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",28.999704,4.822396,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",30.001736,4.822396,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",31.003195,4.822396,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",32.000155,4.822396,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",32.999800,4.822396,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",33.999863,4.822396,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",35.000245,4.822396,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",36.000092,4.822396,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",37.000279,4.822396,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",38.002011,4.905737,0.00832,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",39.000527,4.905737,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",40.002414,4.905737,0.0,20.53906,48.17578,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",41.000221,25.156259,2.029503,20.57812,47.50000,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",42.000323,26.221794,0.106543,19.83984,47.49219,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",43.003119,26.934742,0.071096,19.83984,47.49219,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",44.001542,26.934742,0.0,19.83984,47.49219,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",45.000124,26.934742,0.0,19.83984,47.49219,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",46.000552,27.164917,0.023008,19.81250,47.46875,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",47.000260,27.164917,0.0,19.81250,47.46875,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",48.000779,27.245387,0.008043,19.78906,47.44531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",48.999294,27.245387,0.0,19.78906,47.44531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",50.003757,27.245387,0.0,19.78906,47.44531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",51.003049,27.245387,0.0,19.78906,47.44531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",51.999406,27.245387,0.0,19.78906,47.44531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",53.002689,27.245387,0.0,19.78906,47.44531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",54.000009,27.245387,0.0,19.78906,47.44531,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",54.999266,123.394380,9.622048,32.21094,68.01172,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",55.999714,193.344343,6.991864,24.91797,52.64453,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",56.999701,193.695440,0.03511,24.92188,52.64844,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",58.001448,252.791159,5.899266,25.10156,52.73828,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",59.003290,299.898044,4.702027,25.03125,52.74219,0
+PockSettled,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, title scroll resumed near end",60.001525,344.947507,4.512912,25.03125,52.74219,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",1.004843,5.339166,0.531363,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",2.004957,9.490766,0.415113,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",3.004942,13.913562,0.442286,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",4.004925,17.763873,0.385038,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",5.004977,23.199757,0.54356,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",6.004926,28.305900,0.51064,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",7.004947,32.681788,0.43758,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",8.004968,37.061193,0.437931,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",9.000288,41.359517,0.431853,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",10.004933,45.123221,0.37463,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",11.004976,49.824527,0.47011,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",12.001017,54.942786,0.51386,16.92969,48.83203,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",13.003210,59.397212,0.444468,16.93359,48.83594,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",14.003725,63.332334,0.39331,16.93359,48.83594,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",15.000651,68.056477,0.473871,16.93750,48.83984,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",16.004544,72.330838,0.425779,16.94141,48.84375,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",17.004335,77.205961,0.487614,16.94141,48.84375,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",18.001964,83.150622,0.595879,16.94922,48.85156,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",19.003475,87.882375,0.472461,16.94922,48.85156,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",20.003528,92.788967,0.490633,16.95312,48.85547,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",21.003940,97.304903,0.451408,16.95312,48.85547,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",22.004563,101.782153,0.447446,16.95312,48.85547,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",23.001155,106.877599,0.511287,16.95703,48.85938,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",24.002616,111.253258,0.436928,16.95703,48.85938,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",25.000760,115.577814,0.43326,16.95703,48.85938,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",26.002764,120.288449,0.470121,16.95703,48.85938,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",27.001121,125.185814,0.490542,16.96094,48.86328,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",28.002469,128.892238,0.370143,16.96094,48.86328,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",29.002789,132.912946,0.401942,16.96094,48.86328,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",30.001011,138.089349,0.518562,16.96094,48.86328,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",31.001110,142.954014,0.486418,16.96484,48.86719,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",32.000997,150.261474,0.730829,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",32.999557,154.200671,0.394488,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",34.000979,157.963028,0.375701,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",35.002561,161.786579,0.381751,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",36.001015,166.507933,0.472866,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",36.999605,171.120721,0.46193,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",38.001059,175.747252,0.461981,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",39.003346,179.841775,0.408518,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",40.001275,185.189062,0.535838,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",41.004049,189.796230,0.459442,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",42.001055,194.149675,0.436652,16.98047,48.88672,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",43.001153,198.883136,0.4733,16.98438,48.89062,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",44.001065,203.451528,0.456879,16.98828,48.89453,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",44.999366,207.315654,0.38707,16.99609,48.90234,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",46.001017,210.918606,0.359701,16.99609,48.90234,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",47.001167,215.730338,0.481101,16.99609,48.90234,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",48.003546,220.006806,0.426632,16.99609,48.90234,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",49.004089,224.676079,0.466674,17.00000,48.90625,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",50.001107,228.763270,0.409942,17.00391,48.91016,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",51.001249,233.051267,0.428739,17.00391,48.91016,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",52.001015,238.026358,0.497626,17.00781,48.91406,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",52.999609,242.371879,0.435164,17.00781,48.91406,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",54.000994,246.475126,0.409757,17.00781,48.91406,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",55.001420,251.298756,0.482158,17.00781,48.91406,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",56.001068,255.612934,0.43157,17.00781,48.91406,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",57.004009,259.538922,0.391448,17.00781,48.91406,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",58.001003,264.645963,0.512244,17.00781,48.91406,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",59.001113,269.526931,0.488043,17.00781,48.91406,0
+MuseSteady,Muse Bar 4.3.4,"Steady playback, compact Control Strip",60.001038,273.743729,0.421711,17.01172,48.91797,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",1.003396,1.631436,0.162599,9.59375,37.54688,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",2.003482,1.631436,0.0,9.59375,37.54688,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",3.003441,1.631436,0.0,9.59375,37.54688,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",4.003359,1.631436,0.0,9.59375,37.54688,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",5.003427,1.631436,0.0,9.59375,37.54688,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",6.003324,1.685306,0.005388,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",7.003377,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",8.003490,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",9.003449,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",10.003598,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",11.003425,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",12.003400,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",13.003573,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",14.003590,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",15.003362,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",16.003524,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",17.003583,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",18.003448,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",19.003596,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",20.003594,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",21.004456,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",22.003509,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",23.003431,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",24.003518,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",25.003632,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",26.003584,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",27.003506,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",28.003532,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",29.003484,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",30.003486,1.685306,0.0,9.57812,37.53125,0
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",31.003680,161.442990,15.97267,11.97656,42.13672,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",32.003599,309.965423,14.853446,17.21875,49.14844,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",33.003544,313.576809,0.361158,17.21875,49.14844,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",34.003682,317.408696,0.383136,17.21875,49.14844,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",35.003531,321.103614,0.369548,17.21875,49.14844,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",36.003605,326.989555,0.588551,17.06250,48.94531,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",37.003670,331.402694,0.441285,16.95312,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",38.003765,336.135074,0.473193,16.95312,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",39.003551,340.446415,0.431226,16.92578,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",40.003643,344.802906,0.435609,16.92578,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",41.003674,349.682035,0.487898,16.92578,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",42.003626,354.458114,0.477631,16.92578,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",43.003535,358.327912,0.387015,16.92578,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",44.003565,363.667078,0.533901,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",45.003691,367.818678,0.415108,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",46.003681,372.241474,0.442284,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",47.003666,376.091785,0.385037,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",48.003724,381.527669,0.543557,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",49.003664,386.633812,0.510645,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",50.003694,391.009700,0.437576,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",51.003707,395.389105,0.437935,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",52.003916,399.687429,0.429743,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",53.003677,403.451133,0.37646,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",54.003735,408.152439,0.470103,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",54.999799,413.270698,0.513848,16.92969,48.83203,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",56.001944,417.725124,0.444489,16.93359,48.83594,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",57.003705,421.660246,0.39282,16.93359,48.83594,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",58.003429,426.384389,0.472545,16.93750,48.83984,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",59.003717,430.658750,0.427313,16.94141,48.84375,1
+MuseBar,Muse Bar 4.3.4,"Warm-up and song change, overlaps MuseSteady",60.003855,435.533873,0.487445,16.94141,48.84375,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",1.003837,3.798687,0.378438,19.80469,47.34375,0
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",2.004017,3.874666,0.007597,19.80469,47.33984,0
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",3.003778,4.220883,0.03463,19.75781,47.29297,0
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",4.003967,5.261178,0.10401,19.51172,47.01562,0
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",5.003573,39.894634,3.464711,20.17188,47.80859,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",6.004159,52.258643,1.235677,20.55859,48.17969,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",7.000380,96.569918,4.447936,20.71875,48.29688,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",8.004273,173.744900,7.68757,20.72266,48.30078,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",9.003239,256.542510,8.288331,20.72656,48.30469,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",10.002966,339.203899,8.268396,20.58984,48.16797,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",11.004437,416.206301,7.68893,20.57812,48.15625,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",12.003075,495.139614,7.904097,20.59375,48.17188,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",13.003125,569.852074,7.470872,20.59766,48.17578,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",14.003558,649.221728,7.93353,20.60547,48.18359,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",15.004509,721.870081,7.257933,20.60938,48.18750,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",16.002901,810.762363,8.903545,20.61719,48.19531,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",17.003266,897.402480,8.66085,20.62891,48.20703,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",18.003795,987.320589,8.987057,20.63281,48.21094,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",19.003334,1077.574972,9.029601,20.64453,48.22266,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",20.002463,1159.034924,8.153097,20.68359,48.26172,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",21.004515,1237.089340,7.789458,20.69141,48.25781,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",22.003513,1307.629217,7.061063,20.69922,48.26562,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",23.003219,1332.785860,2.516404,20.69922,48.26562,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",24.003526,1333.345601,0.055957,20.65234,48.26562,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",25.002705,1333.813757,0.046854,20.65234,48.26562,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",26.003168,1333.813757,0.0,20.65234,48.26562,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",27.003648,1333.813757,0.0,20.65234,48.26562,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",28.002927,1333.813757,0.0,20.65234,48.26562,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",29.001290,1333.813757,0.0,20.65234,48.26562,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",30.004154,1334.044327,0.022991,20.57031,48.21094,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",31.003388,1334.044327,0.0,20.57031,48.21094,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",32.003370,1334.044327,0.0,20.57031,48.21094,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",33.004237,1334.538061,0.049331,20.57812,48.14453,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",34.003448,1334.538061,0.0,20.57812,48.14453,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",35.003297,1334.538061,0.0,20.57812,48.14453,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",36.003586,1334.538061,0.0,20.57812,48.14453,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",37.003618,1334.538061,0.0,20.57812,48.14453,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",38.003381,1334.584251,0.00462,20.56250,48.12891,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",39.002724,1335.709177,0.112567,20.52344,48.16016,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",40.002608,1336.366136,0.065704,20.52734,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",41.003950,1336.366136,0.0,20.52734,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",42.004441,1336.366136,0.0,20.52734,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",43.003549,1337.077440,0.071194,20.53906,48.17969,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",44.003218,1337.155297,0.007788,20.53906,48.17969,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",45.003347,1337.155297,0.0,20.53906,48.17969,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",46.004028,1337.155297,0.0,20.53906,48.17969,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",47.003363,1337.400077,0.024494,20.54297,48.18359,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",48.001787,1337.533698,0.013383,20.54297,48.18359,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",49.002786,1337.574419,0.004068,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",50.003205,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",51.004250,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",52.003397,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",53.003516,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",54.003149,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",55.003077,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",56.003252,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",57.000364,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",58.002718,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",59.003500,1337.574419,0.0,20.52344,48.16406,1
+PockStatic,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, song change, overlaps PockSteady and PockSettled",59.999325,1337.574419,0.0,20.52344,48.16406,1
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",1.000121,76.690499,7.661048,20.69141,48.25781,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",2.003281,155.291901,7.83538,20.69922,48.25781,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",3.004300,196.665611,4.133159,20.69922,48.26562,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",4.004806,197.225352,0.055946,20.65234,48.26562,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",5.000263,197.693508,0.047029,20.65234,48.26562,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",6.000108,197.693508,0.0,20.65234,48.26562,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",7.002195,197.693508,0.0,20.65234,48.26562,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",8.000296,197.693508,0.0,20.65234,48.26562,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",9.000073,197.693508,0.0,20.65234,48.26562,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",10.000419,197.924078,0.023049,20.57031,48.21094,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",11.002108,197.924078,0.0,20.57031,48.21094,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",12.004773,197.924078,0.0,20.57031,48.21094,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",12.999962,198.177686,0.025483,20.57812,48.19531,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",14.000489,198.417812,0.024,20.57812,48.14453,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",15.000347,198.417812,0.0,20.57812,48.14453,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",16.000839,198.417812,0.0,20.57812,48.14453,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",17.002226,198.417812,0.0,20.57812,48.14453,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",18.002914,198.417812,0.0,20.57812,48.14453,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",19.004577,198.464002,0.004611,20.48828,48.12891,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",20.002849,200.245887,0.178497,20.52734,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",21.004566,200.245887,0.0,20.52734,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",22.000071,200.245887,0.0,20.52734,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",23.000348,200.957191,0.071111,20.53906,48.17969,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",24.001972,200.957191,0.0,20.53906,48.17969,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",24.999710,201.035048,0.007803,20.53906,48.17969,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",26.000037,201.035048,0.0,20.53906,48.17969,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",27.000375,201.279828,0.02447,20.54297,48.18359,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",28.003508,201.413449,0.01332,20.54297,48.18359,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",29.001120,201.413449,0.0,20.54297,48.18359,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",30.003058,201.454170,0.004064,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",31.002912,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",32.000491,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",33.001672,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",34.002211,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",35.001937,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",36.002215,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",37.003506,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",38.003547,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",39.000653,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",40.001026,201.454170,0.0,20.52344,48.16406,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",40.999999,203.245614,0.179329,20.55859,48.19531,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",42.000036,203.245614,0.0,20.55859,48.19531,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",43.000072,203.245614,0.0,20.55859,48.19531,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",44.000201,203.245614,0.0,20.55859,48.19531,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",45.000227,203.245614,0.0,20.55859,48.19531,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",46.000185,203.286398,0.004079,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",46.999531,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",48.002264,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",49.000586,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",49.999512,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",51.000304,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",51.999811,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",53.000466,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",54.003276,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",55.000936,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",56.001096,203.286398,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",57.001903,203.369739,0.008327,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",57.999513,203.369739,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",59.000021,203.369739,0.0,20.53906,48.17578,0
+PockSteady,Pock 0.9.0-22 + Spotify Playing 1.1,"Animated icon and progress off, includes scrolling, overlaps PockStatic and PockSettled",59.999443,223.620261,2.026223,20.57812,47.50000,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",1.001922,0.287762,0.028723,12.49219,18.46875,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",2.001919,0.716009,0.042825,12.49219,18.46875,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",3.002026,1.161044,0.044499,12.49219,18.46875,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",4.001858,1.513225,0.035224,12.49219,18.46875,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",5.001777,1.920620,0.040743,12.49219,18.46875,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",6.001959,2.308164,0.038747,12.49219,18.46875,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",7.001863,2.645648,0.033752,12.49219,18.46875,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",8.001930,2.980539,0.033487,12.49219,18.46875,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",9.001898,3.259166,0.027864,12.49219,18.46875,0
+startup-helper,Pock startup helper (osascript),"Separate 10s sample while waiting, excluded from app totals",10.001938,3.695486,0.04363,12.49219,18.46875,0
